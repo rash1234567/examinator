@@ -24,3 +24,9 @@ All feature documentation lives in **[`docs/`](./docs/README.md)**:
 ```
 http://localhost:8989
 ```
+
+Interactive API docs (Swagger):
+
+```
+http://localhost:8989/api/docs
+```

@@ -7,6 +7,7 @@ API and setup docs for the Examinator LMS backend (MVP).
 | Document | Description |
 |----------|-------------|
 | [SETUP.md](./SETUP.md) | Local development, database, email (Mailpit), environment variables |
+| Swagger UI | Interactive docs at `http://localhost:8989/api/docs` while the server is running |
 | [API.md](./API.md) | Full REST API reference (auth + courses) |
 | [STUDENTS-AND-ENROLLMENT.md](./STUDENTS-AND-ENROLLMENT.md) | Students, bulk JSON, enrollment |
 | [DATA-MODEL.md](./DATA-MODEL.md) | Database models and relationships |
@@ -27,7 +28,8 @@ All API routes are prefixed with `/api`.
 1. Start PostgreSQL and run migrations — see [SETUP.md](./SETUP.md).
 2. Start Mailpit for email — see [SETUP.md](./SETUP.md).
 3. `npm run dev` in `examinator-backend`.
-4. Register an examiner → verify email → login → use `accessToken` on course routes — see [API.md](./API.md).
+4. Open Swagger at `http://localhost:8989/api/docs`.
+5. Register an examiner → verify email → login → click **Authorize** and paste `accessToken`.
 
 ## Maintaining these docs
 

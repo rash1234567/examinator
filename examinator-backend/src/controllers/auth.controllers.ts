@@ -95,7 +95,7 @@ export async function verifyEmail(req: Request, res: Response) {
     });
 
     return res.status(200).json({
-      message: "Email verified successfully 🎉",
+      message: "Email verified successfully",
     });
 
   } catch (error: any) {

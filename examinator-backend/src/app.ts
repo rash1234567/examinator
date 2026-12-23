@@ -6,11 +6,14 @@ import coursesRouter from "./router/courses.routes";
 import studentRouter from "./router/student.routes";
 import { errorMiddleware } from "./middleware/error.middleware";
 import prisma from "./prisma/client";
+import { setupSwagger } from "./docs/swagger";
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
+
+setupSwagger(app);
 
 app.use((req, res, next) => {
   console.log("GLOBAL HIT:", req.method, req.url);

@@ -71,6 +71,21 @@ npm run dev
 
 Server logs: `Server running on port 8989` (or your `PORT`).
 
+## Swagger (retest the API)
+
+With the server running, open:
+
+```
+http://localhost:8989/api/docs
+```
+
+Raw OpenAPI JSON: `http://localhost:8989/api/docs.json`
+
+1. Register / verify / login.
+2. Copy `accessToken` from the login response.
+3. Click **Authorize** and paste the token.
+4. Try the course, student, and enrollment endpoints.
+
 ## Prisma Studio (optional)
 
 ```bash
